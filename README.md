@@ -54,7 +54,7 @@ Budgets · Accounts · Credit cards & EMIs · Loans · Invoices
 
 - **Your brand, your colours** — set a brand colour and logo in *Settings → Branding*.
 - **Branded invoices** — the logo and colour appear on every invoice PDF.
-- **Savings statement** — a branded PDF for any savings account and period, with opening/closing balance, deposits, withdrawals and a running balance.
+- **Savings statement** — see any savings account's year at a glance: opening/closing balance, deposits, withdrawals and every dated transaction with a running balance.
 
 <sub>[Full release notes →](../../releases)</sub>
 
