@@ -14,7 +14,7 @@ Budgets · Accounts · Credit cards & EMIs · Loans · Invoices
 &nbsp;
 <a href="https://personalfinance-webapp.vercel.app/"><img src="https://img.shields.io/badge/Open_Web_App-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Open Web App"></a>
 
-<sub>v1.19 · Build 148 · macOS 14+ · Screenshots use sample data</sub>
+<sub>v1.20 · Build 149 · macOS 14+ · Screenshots use sample data</sub>
 
 </div>
 
@@ -50,18 +50,17 @@ Budgets · Accounts · Credit cards & EMIs · Loans · Invoices
 </tr>
 </table>
 
-## What's new in 1.19
+## What's new in 1.20
 
-- **Rich item descriptions** — bold, italic, underline, lists, quotes and links.
-- **Invoice preview** — press *Next* to see the finished invoice, then download, print or send it.
-- **Safer sync** — your business details can never be wiped by an empty sync.
-- Several receiving accounts, totals in any currency, and Mark as Paid adds to Income.
+- **Your brand, your colours** — set a brand colour and logo in *Settings → Branding*.
+- **Branded invoices** — the logo and colour appear on every invoice PDF.
+- **Savings statement** — a branded PDF for any savings account and period, with opening/closing balance, deposits, withdrawals and a running balance.
 
 <sub>[Full release notes →](../../releases)</sub>
 
 ## Install
 
-1. Download **`PersonalFinance-v1.19.dmg`** from the [latest release](../../releases/latest).
+1. Download **`PersonalFinance-v1.20.dmg`** from the [latest release](../../releases/latest).
 2. Drag **PersonalFinance** into **Applications** and open it.
 
 <details>
