@@ -14,7 +14,7 @@ Budgets · Accounts · Credit cards & EMIs · Loans · Invoices
 &nbsp;
 <a href="https://personalfinance-webapp.vercel.app/"><img src="https://img.shields.io/badge/Open_Web_App-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Open Web App"></a>
 
-<sub>v1.25 · Build 154 · macOS 14+ · Screenshots use sample data</sub>
+<sub>v1.26 · Build 155 · macOS 14+ · Screenshots use sample data</sub>
 
 </div>
 
@@ -27,7 +27,7 @@ Budgets · Accounts · Credit cards & EMIs · Loans · Invoices
 <td width="33%" valign="top"><h3>⚡ Fast to keep up</h3>⌘N quick add, remembered accounts, and amounts like <code>1.5k</code>, <code>2L</code> or <code>120+80</code>.</td>
 </tr>
 <tr>
-<td valign="top"><h3>🧾 Bill your clients</h3>Invoices in any currency with rich descriptions, a live preview and one-click PDF, email or WhatsApp.</td>
+<td valign="top"><h3>🧾 Bill your clients</h3>Invoices in any currency with your logo and brand colour, a live preview and one-click PDF, email or WhatsApp.</td>
 <td valign="top"><h3>☁️ Synced everywhere</h3>Mac and web share one account. Works fully offline on the Mac.</td>
 <td valign="top"><h3>🔒 Private</h3>Your data stays in your own account. No ads, no tracking.</td>
 </tr>
@@ -45,22 +45,23 @@ Budgets · Accounts · Credit cards & EMIs · Loans · Invoices
 <td><img src="assets/screenshots/reports.png" alt="Reports"><p align="center"><sub><b>Reports</b> — trends and PDF export</sub></p></td>
 </tr>
 <tr>
-<td><img src="assets/screenshots/invoice-preview.png" alt="Invoice preview"><p align="center"><sub><b>Invoice preview</b> — download, print, email, WhatsApp</sub></p></td>
+<td><img src="assets/screenshots/invoice-preview.png" alt="Invoice preview"><p align="center"><sub><b>Invoice preview</b> — your logo and colour, PDF, print, email, WhatsApp</sub></p></td>
 <td><img src="assets/screenshots/clients.png" alt="Clients"><p align="center"><sub><b>Clients</b> — billed and unpaid in their currency</sub></p></td>
 </tr>
 </table>
 
-## What's new in 1.25
+## What's new in 1.26
 
-- **Multi-currency wallets** — keep USD, EUR, GBP and more in one account, with the total in your own currency at today's rate.
-- **Convert currency** — inside a wallet, between wallets, or to a bank account.
-- **Transfer fees** — add a fee to any transfer between accounts. Fees count as an expense on their own "Fees" line.
+- **Your logo and colour on invoices** — set them right from the invoice preview and watch it update. Any colour stays readable.
+- **Synced branding** — the logo now follows your account, so Mac and web print the same invoice.
+- **Complete backups** — clients, invoices and business details are included.
+- **Screen-by-screen check** — fixes to page breaks, small windows and popups.
 
 <sub>[Full release notes →](../../releases)</sub>
 
 ## Install
 
-1. Download **`PersonalFinance-v1.25.dmg`** from the [latest release](../../releases/latest).
+1. Download **`PersonalFinance-v1.26.dmg`** from the [latest release](../../releases/latest).
 2. Drag **PersonalFinance** into **Applications** and open it.
 
 <details>
