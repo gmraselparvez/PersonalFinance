@@ -12,9 +12,11 @@ Budgets · Accounts · Credit cards & EMIs · Loans · Invoices
 
 <a href="../../releases/latest"><img src="https://img.shields.io/badge/Download_for_macOS-7C5CFF?style=for-the-badge&logo=apple&logoColor=white" alt="Download for macOS"></a>
 &nbsp;
+<a href="../../releases/tag/v1.27-windows-test4"><img src="https://img.shields.io/badge/Download_for_Windows_(test)-0078D4?style=for-the-badge" alt="Download for Windows (test version)"></a>
+&nbsp;
 <a href="https://personalfinance-webapp.vercel.app/"><img src="https://img.shields.io/badge/Open_Web_App-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Open Web App"></a>
 
-<sub>v1.26 · Build 155 · macOS 14+ · Screenshots use sample data</sub>
+<sub>Mac: v1.26 · Build 155 · macOS 14+ &nbsp;|&nbsp; Windows: v1.27 test 4 · Windows 10 and 11, 64-bit<br>Screenshots use sample data</sub>
 
 </div>
 
@@ -61,10 +63,10 @@ Budgets · Accounts · Credit cards & EMIs · Loans · Invoices
 
 ## Install
 
+### Mac
+
 1. Download **`PersonalFinance-v1.26.dmg`** from the [latest release](../../releases/latest).
 2. Drag **PersonalFinance** into **Applications** and open it.
-
-**On Windows?** A [test version for Windows](../../releases/tag/v1.27-windows-test4) is ready to try. Keep a backup while it is being tested.
 
 <details>
 <summary><b>macOS says it can't verify the app?</b></summary>
@@ -77,6 +79,13 @@ Open **System Settings → Privacy & Security**, click **Open Anyway** next to P
 Only do this for downloads from this repository's releases.
 </details>
 
+### Windows (test version)
+
+1. Download **`PersonalFinance-Setup.exe`** from the [Windows test release](../../releases/tag/v1.27-windows-test4).
+2. Open it. If Windows says "Windows protected your PC", choose **More info → Run anyway**.
+
+Keep a backup while it is being tested. Cloud sync on Windows has not been tried with a real account yet.
+
 <details>
 <summary><b>Keyboard shortcuts</b></summary>
 <br>
@@ -88,6 +97,8 @@ Only do this for downloads from this repository's releases.
 | ⌘← / ⌘→ | Previous / next month |
 | ⌘F | Search |
 | ⌘B ⌘I ⌘U | Bold, italic, underline in descriptions |
+
+On Windows, use Ctrl instead of ⌘.
 </details>
 
 ---
