@@ -64,6 +64,8 @@ Budgets · Accounts · Credit cards & EMIs · Loans · Invoices
 1. Download **`PersonalFinance-v1.26.dmg`** from the [latest release](../../releases/latest).
 2. Drag **PersonalFinance** into **Applications** and open it.
 
+**On Windows?** A [test version for Windows](../../releases/tag/v1.27-windows-test4) is ready to try. Keep a backup while it is being tested.
+
 <details>
 <summary><b>macOS says it can't verify the app?</b></summary>
 <br>
