@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Personal Finance</title>
+    <item>
+      <title>Version 1.29</title>
+      <pubDate>Wed, 30 Dec 2026 04:07:32 -0000</pubDate>
+      <sparkle:version>158</sparkle:version>
+      <sparkle:shortVersionString>1.29</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>The app checks for a new version once a day and offers to download and install it. No more downloading by hand.</li><li>Check yourself with Personal Finance › Check for Updates…, or in Settings › Updates.</li><li>Updates can also install by themselves: turn it on in Settings › Updates.</li></ul>]]></description>
+      <enclosure url="https://github.com/gmraselparvez/PersonalFinance/releases/download/v1.29-build158/PersonalFinance-v1.29.dmg" type="application/octet-stream" sparkle:edSignature="8p/JbThe0hyA3RaabD0dRxG3sBWbgbdTFOVMffX3rtxHe+osQL7TtJ1+lQn8Yu7XwczbAl9YWT56myhioVV7Cg==" length="11352764"/>
+    </item>
+  </channel>
+</rss>

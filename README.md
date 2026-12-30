@@ -16,7 +16,7 @@ Budgets · Accounts · Credit cards & EMIs · Loans · Invoices
 &nbsp;
 <a href="https://personalfinance-webapp.vercel.app/"><img src="https://img.shields.io/badge/Open_Web_App-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Open Web App"></a>
 
-<sub>Mac: v1.26 · Build 155 · macOS 14+ &nbsp;|&nbsp; Windows: v1.27 test 4 · Windows 10 and 11, 64-bit<br>Screenshots use sample data</sub>
+<sub>Mac: v1.29 · Build 158 · macOS 14+ &nbsp;|&nbsp; Windows: v1.27 test 4 · Windows 10 and 11, 64-bit<br>Screenshots use sample data</sub>
 
 </div>
 
@@ -52,12 +52,11 @@ Budgets · Accounts · Credit cards & EMIs · Loans · Invoices
 </tr>
 </table>
 
-## What's new in 1.26
+## What's new in 1.29
 
-- **Your logo and colour on invoices** — set them right from the invoice preview and watch it update. Any colour stays readable.
-- **Synced branding** — the logo now follows your account, so Mac and web print the same invoice.
-- **Complete backups** — clients, invoices and business details are included.
-- **Screen-by-screen check** — fixes to page breaks, small windows and popups.
+- **In-app updates** — the app finds new versions and installs them for you.
+- **New first-run setup** — a welcome screen and four short steps, with a live summary.
+- **Budget rollover fix** — saving a month's budget no longer counts rolled-over money twice.
 
 <sub>[Full release notes →](../../releases)</sub>
 
@@ -65,8 +64,10 @@ Budgets · Accounts · Credit cards & EMIs · Loans · Invoices
 
 ### Mac
 
-1. Download **`PersonalFinance-v1.26.dmg`** from the [latest release](../../releases/latest).
+1. Download **`PersonalFinance-v1.29.dmg`** from the [latest release](../../releases/latest).
 2. Drag **PersonalFinance** into **Applications** and open it.
+
+From v1.29 on, the app updates itself: choose **Check for Updates…** in the app menu.
 
 <details>
 <summary><b>macOS says it can't verify the app?</b></summary>
