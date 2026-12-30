@@ -3,13 +3,13 @@
   <channel>
     <title>Personal Finance</title>
     <item>
-      <title>Version 1.29</title>
-      <pubDate>Wed, 30 Dec 2026 04:07:32 -0000</pubDate>
-      <sparkle:version>158</sparkle:version>
-      <sparkle:shortVersionString>1.29</sparkle:shortVersionString>
+      <title>Version 1.30</title>
+      <pubDate>Wed, 30 Dec 2026 04:41:22 -0000</pubDate>
+      <sparkle:version>159</sparkle:version>
+      <sparkle:shortVersionString>1.30</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>The app checks for a new version once a day and offers to download and install it. No more downloading by hand.</li><li>Check yourself with Personal Finance › Check for Updates…, or in Settings › Updates.</li><li>Updates can also install by themselves: turn it on in Settings › Updates.</li></ul>]]></description>
-      <enclosure url="https://github.com/gmraselparvez/PersonalFinance/releases/download/v1.29-build158/PersonalFinance-v1.29.dmg" type="application/octet-stream" sparkle:edSignature="8p/JbThe0hyA3RaabD0dRxG3sBWbgbdTFOVMffX3rtxHe+osQL7TtJ1+lQn8Yu7XwczbAl9YWT56myhioVV7Cg==" length="11352764"/>
+      <description><![CDATA[<ul><li>One sign-in form everywhere: Continue with Google, or your email. &quot;Create an account&quot; is a link, no longer a second button next to Sign In.</li><li>Settings shows a single Sign In… button when you&#x27;re signed out, and your account on one line when you&#x27;re signed in.</li><li>A new account gets a &quot;Check your email&quot; screen instead of a red error.</li><li>On a new Mac, the app asks which data to keep and says what each choice replaces.</li><li>Google&#x27;s page says Personal Finance instead of a technical address.</li></ul>]]></description>
+      <enclosure url="https://github.com/gmraselparvez/PersonalFinance/releases/download/v1.30-build159/PersonalFinance-v1.30.dmg" type="application/octet-stream" sparkle:edSignature="nQeiQCfqWEVkzki6oeF+7cx/CGhpaO/7QfT73izyKQNnozjNuiK9PG8aa0rkSHokLV++BJWO3nI+rSHpMfS1BQ==" length="11342263"/>
     </item>
   </channel>
 </rss>
